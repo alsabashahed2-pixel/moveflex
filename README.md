@@ -5,4 +5,4 @@ ID: (202430024)
 Observer: MovieFlix is the subject and users are the observers.
 Each genre has its own list of subscribers.
 
-ص
+
